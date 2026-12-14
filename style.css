@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  background: #f4f5f7;
+  color: #555555;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2 {
+  font-family: "Lora", serif;
+  color: #1b2a4a;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 16px 0 8px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-top: 0;
+}
+
+h2 i {
+  color: #2e86de;
+  margin-right: 8px;
+}
+
+a {
+  color: #2e86de;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #1b2a4a;
+}
+
+.container {
+  width: 700px;
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.card-profile {
+  text-align: center;
+  padding: 40px 30px;
+  margin-bottom: 30px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-white {
+  padding: 30px 20px;
+  margin-bottom: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.avatar {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.avatar img {
+  position: absolute;
+  width: 500px;
+  left: -217px;
+  top: -115px;
+}
+
+.img-shadowed {
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.btn-blue {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 24px;
+  background: #2e86de;
+  color: #ffffff;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-blue:hover {
+  background: #1b2a4a;
+  color: #ffffff;
+}
+
+.footer {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.list-inline li {
+  display: inline-block;
+  padding: 10px;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  .list-inline li {
+    display: block;
+  }
+}
